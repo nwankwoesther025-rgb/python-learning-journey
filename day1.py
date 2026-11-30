@@ -1,0 +1,6 @@
+print("Esther Makuochi")
+print("I am from Nigeria.")
+print("I am a teacher")
+print("I am learning AI Stack Engineering")
+print("Committed to continuous learning,disciplined growth,and building innovative solutions through technology.")
+print("Every day is an opportunity to become better than I was yesterday.")
